@@ -232,3 +232,17 @@ body{-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
 @media (width<=767px){.flow{grid-template-columns:1fr}.brand-name>b{font-size:16px}.brand-name>span{font-size:8px}.mobile-nav>a{font-size:10.5px}}
 .desktop-nav a,.header-cta{white-space:nowrap}
 @media (width>=768px) and (width<=1000px){.header-cta{display:none!important}.brand-name>b{font-size:17px}.brand-name>span{font-size:8px}.desktop-nav a{margin:0 2px;font-size:13.5px}}
+
+/* tour work */
+.job .lead{margin:-6px 0 22px}.job-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.job-grid.four{grid-template-columns:repeat(4,1fr)}
+.job-grid .gallery-item{height:270px}.job-grid .gallery-item>img{animation:none}
+.job-grid img[src$="job-10.jpg"]{object-position:50% 25%}.job-grid img[src$="job-12.jpg"]{object-position:20% 50%}
+.job video{display:block;width:100%;max-width:900px;margin-inline:auto;border-radius:16px;background:#000;aspect-ratio:848/478}
+.dubai{display:grid;grid-template-columns:minmax(0,340px) 1fr;gap:14px}.dubai video{aspect-ratio:9/16;height:100%;object-fit:cover}
+.dubai .job-grid{grid-template-columns:1fr 1fr}.dubai .gallery-item{height:100%;min-height:290px}
+@media (width<=767px){.job-grid,.job-grid.four,.dubai .job-grid{grid-template-columns:1fr 1fr;gap:10px}.job-grid .gallery-item{height:200px}.job-grid.three>:first-child{grid-column:1/-1;height:240px}.job-grid .gallery-caption{font-size:12px;padding:36px 10px 10px}
+.dubai{grid-template-columns:1fr}.dubai video{max-width:300px;height:auto}.dubai .gallery-item{height:200px;min-height:0}}
+@media (width>=768px){.dubai .gallery-item{height:310px;min-height:0}.dubai video{height:634px;aspect-ratio:auto}}
+
+.wall{columns:4;column-gap:12px}.wall .gallery-item{display:block;width:100%;height:auto;margin-bottom:12px;break-inside:avoid}.wall .gallery-item>img{height:auto;animation:none}.wall .gallery-caption{position:static;display:block;background:var(--navy);padding:10px 12px;font-size:12.5px}
+@media (width<=767px){.wall{columns:2;column-gap:10px}}
